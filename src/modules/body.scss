@@ -1,0 +1,77 @@
+@use 'variables' as *;
+
+main {
+  padding: 10px;
+  background: #000;
+  color: $secondaryColor;
+}
+
+main section {
+  margin-bottom: 20px;
+}
+
+main header {
+  margin-bottom: 10px;
+}
+
+main h1 {
+  font-family: $headerFont;
+  font-size: 1.5rem;
+  color: $secondaryColor;
+  margin: 0;
+}
+
+main picture {
+  display: block;
+}
+
+main img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* DESKTOP */
+@media (min-width: $breakpoint) {
+  main {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    display: flex;
+    gap: 20px;
+    align-items: flex-end;
+
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.85);
+    z-index: 10;
+  }
+
+  main section {
+    margin: 0;
+    flex: 0 0 320px;
+    transition: transform 0.25s ease-in-out;
+  }
+
+  main section:hover {
+    transform: scale(1.05);
+  }
+
+  main header {
+    display: none;
+  }
+
+  main picture {
+    display: block;
+  }
+
+  main img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  }
+}

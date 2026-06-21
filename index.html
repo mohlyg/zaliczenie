@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8"/>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <script type="module" src="/src/main.js" defer></script>
+
+  <title>NotFlix</title>
+  <meta name="description" content="Seriale i filmy"/>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" integrity="sha512-NhSC1YmyruXifcj/KFRWoC561YpHpc5Jtzgvbuzx5VozKpWvQ+4nXhPdFgmx8xqexRcpAglTj9sIBWINXa8x5w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/src/main.scss">
+</head>
+
+  <body>
+  <header>
+    <h1>
+      <a href="/" title="Go to homepage">NotFlix</a>
+    </h1>
+    <nav>
+      <button id="toggleMenu">Menu</button>
+      <ul id="menu">
+        <li>
+          <a href="/" title="Go to homepage">Home</a>
+        </li>
+        <li>
+          <a href="/#seriale">Seriale</a>
+        </li>
+        <li>
+          <a href="/#filmy">Filmy</a>
+        </li>
+        <li>
+          <a href="/#ostatnie">Ostatnie</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+
+    <section id="ostatnie" class="ostatnie">
+      <header class="ostatnie__header">
+        <h1 class="ostatnie__header-text">Ostatnio oglądane</h1>
+      </header>
+      <picture class="ostatnie__image" >
+        <source srcset="/img/pb.webp" />
+        <img src="/img/pb.webp" alt="Peaky Blinders"/>
+      </picture>
+    </section>
+
+    <section id="seriale" class="seriale">
+      <header class="seriale__header">
+        <h1 class="seriale__header-text">Seriale</h1>
+      </header>
+      <picture class="seriale__image" >
+        <source srcset="/img/bb.webp" />
+        <img src="/img/bb.webp" alt="Breaking Bad"/>
+      </picture>
+    </section>
+
+    <section id="filmy" class="filmy">
+      <header class="filmy__header">
+        <h1 class="filmy__header-text">Filmy</h1>
+      </header>
+      <picture class="filmy__image" >
+        <source srcset="/img/rb.webp" />
+        <img src="/img/rb.webp" alt="Robin Hood"/>
+      </picture>
+    </section>
+
+  </main>
+
+  </body>
+</html>
